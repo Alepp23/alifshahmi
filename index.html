@@ -24,7 +24,23 @@
   <script src="clothing.js" defer></script>
   <title>alifshahmi.</title>
   <style>
-    .about-social { flex-wrap: wrap; row-gap: 8px; }
+    .about-social {
+      left: 10%;
+      width: 85%;
+      flex-wrap: nowrap;
+      justify-content: center;
+      gap: calc(24 * var(--unit));
+      font-size: calc(30 * var(--unit));
+    }
+    .about-social a { flex-shrink: 0; }
+    @media (max-width: 700px) {
+      .about-social {
+        left: auto;
+        width: 100%;
+        gap: 12px;
+        font-size: clamp(13px, 4vw, 17px);
+      }
+    }
     @media (min-width: 901px) {
       .footer-contact { column-gap: calc(48 * var(--unit)); }
     }
